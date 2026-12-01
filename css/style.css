@@ -1,0 +1,357 @@
+/* ==========================
+   TEMA ROXO E ROSA
+   BOOTSTRAP
+========================== */
+
+:root {
+    --roxo: #8e44ad;
+    --roxo-escuro: #4b0082;
+    --roxo-claro: #e1bee7;
+    --rosa: #ec407a;
+    --rosa-choque: #ff1493;
+    --rosa-escuro: #c2185b;
+    --rosa-claro: #fce4ec;
+    --fundo: #fff5fa;
+    --texto: #ff1493;
+    --branco: #ffffff;
+}
+
+/* FUNDO */
+body {
+    background-color: var(--fundo);
+    color: var(--rosa-choque) !important;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* TEXTOS */
+p, span, li, label, small, strong, em {
+    color: var(--rosa-choque);
+}
+
+/* TÍTULOS */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--rosa-choque) !important;
+}
+
+/* ==========================
+   NAVBAR SUPERIOR
+========================== */
+
+.navbar {
+    background-color: var(--roxo-escuro) !important;
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+    color: white !important;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--rosa-claro) !important;
+}
+
+/* ==========================
+   MENU LATERAL
+========================== */
+
+/* Links do menu */
+.sidebar .nav-link,
+.sidebar .nav-item .nav-link,
+.sidebar a,
+.nav-item .nav-link {
+    color: var(--roxo-escuro) !important;
+}
+
+/* Ícones do menu */
+.sidebar .nav-link i,
+.sidebar .nav-link svg,
+.nav-item .nav-link i {
+    color: var(--roxo-escuro) !important;
+}
+
+/* Hover do menu */
+.sidebar .nav-link:hover,
+.sidebar .nav-item .nav-link:hover,
+.nav-item .nav-link:hover {
+    color: var(--roxo) !important;
+    background-color: var(--rosa-claro) !important;
+}
+
+/* Menu ativo */
+.sidebar .nav-link.active,
+.sidebar .nav-item .nav-link.active,
+.nav-item .nav-link.active {
+    color: var(--roxo) !important;
+    font-weight: bold;
+    background-color: var(--roxo-claro) !important;
+}
+
+/* Títulos das seções do menu */
+.sidebar .sidebar-heading,
+.sidebar-heading {
+    color: var(--rosa-choque) !important;
+}
+
+/* ==========================
+   BOTÕES
+========================== */
+
+.btn-primary {
+    background-color: var(--roxo) !important;
+    border-color: var(--roxo) !important;
+    color: white !important;
+}
+
+.btn-primary:hover {
+    background-color: var(--roxo-escuro) !important;
+}
+
+.btn-secondary {
+    background-color: var(--rosa) !important;
+    border-color: var(--rosa) !important;
+    color: white !important;
+}
+
+.btn-secondary:hover {
+    background-color: var(--rosa-escuro) !important;
+}
+
+.btn-success {
+    background-color: #9c27b0 !important;
+    border-color: #9c27b0 !important;
+    color: white !important;
+}
+
+.btn-danger {
+    background-color: var(--rosa-escuro) !important;
+    border-color: var(--rosa-escuro) !important;
+    color: white !important;
+}
+
+.btn-outline-primary {
+    color: var(--rosa-choque) !important;
+    border-color: var(--rosa-choque) !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--rosa-choque) !important;
+    color: white !important;
+}
+
+/* ==========================
+   CARDS
+========================== */
+
+.card {
+    border: 1px solid var(--roxo-claro);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(142, 68, 173, 0.12);
+    background-color: white;
+}
+
+.card-header {
+    background-color: var(--roxo-claro);
+    color: var(--rosa-choque) !important;
+}
+
+.card-body {
+    color: var(--rosa-choque) !important;
+}
+
+.card-footer {
+    background-color: var(--rosa-claro);
+    color: var(--rosa-choque) !important;
+}
+
+/* ==========================
+   FORMULÁRIOS
+========================== */
+
+.form-control,
+.form-select {
+    border: 1px solid #ce93d8;
+    border-radius: 8px;
+    color: var(--rosa-choque) !important;
+}
+
+.form-control::placeholder {
+    color: #e66bb0;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--rosa-choque);
+    box-shadow: 0 0 0 0.2rem rgba(255, 20, 147, 0.20);
+}
+
+.form-check-input:checked {
+    background-color: var(--roxo);
+    border-color: var(--roxo);
+}
+
+.form-check-label {
+    color: var(--rosa-choque) !important;
+}
+
+/* ==========================
+   TABELAS
+========================== */
+
+.table {
+    color: var(--rosa-choque) !important;
+}
+
+.table thead {
+    background-color: var(--roxo);
+    color: white !important;
+}
+
+.table thead th {
+    color: white !important;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: var(--rosa-claro);
+}
+
+.table td {
+    color: var(--rosa-choque) !important;
+}
+
+/* ==========================
+   ALERTAS
+========================== */
+
+.alert-primary {
+    background-color: var(--roxo-claro);
+    color: var(--rosa-choque) !important;
+    border-color: var(--roxo);
+}
+
+.alert-secondary {
+    background-color: var(--rosa-claro);
+    color: var(--rosa-choque) !important;
+    border-color: var(--rosa);
+}
+
+/* ==========================
+   BADGES
+========================== */
+
+.badge {
+    background-color: var(--rosa-choque) !important;
+    color: white !important;
+}
+
+/* ==========================
+   PAGINAÇÃO
+========================== */
+
+.page-link {
+    color: var(--rosa-choque) !important;
+}
+
+.page-item.active .page-link {
+    background-color: var(--roxo);
+    border-color: var(--roxo);
+    color: white !important;
+}
+
+/* ==========================
+   DROPDOWN
+========================== */
+
+.dropdown-menu {
+    border: 1px solid var(--roxo-claro);
+    border-radius: 10px;
+}
+
+.dropdown-item {
+    color: var(--rosa-choque) !important;
+}
+
+.dropdown-item:hover {
+    background-color: var(--rosa-claro);
+    color: var(--roxo) !important;
+}
+
+/* ==========================
+   MODAIS
+========================== */
+
+.modal-content {
+    border-radius: 15px;
+    border: 1px solid var(--roxo-claro);
+}
+
+.modal-header {
+    background-color: var(--roxo);
+    color: white !important;
+}
+
+.modal-header * {
+    color: white !important;
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+}
+
+.modal-body {
+    color: var(--rosa-choque) !important;
+}
+
+/* ==========================
+   BARRA DE PROGRESSO
+========================== */
+
+.progress-bar {
+    background-color: var(--rosa-choque) !important;
+}
+
+/* ==========================
+   BREADCRUMB
+========================== */
+
+.breadcrumb-item a {
+    color: var(--rosa-choque) !important;
+}
+
+.breadcrumb-item.active {
+    color: var(--roxo) !important;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer {
+    background-color: var(--roxo-escuro);
+    color: white !important;
+    padding: 20px;
+    text-align: center;
+}
+
+footer * {
+    color: white !important;
+}
+
+/* ==========================
+   LINKS GERAIS
+========================== */
+
+a {
+    color: var(--rosa-choque);
+}
+
+a:hover {
+    color: var(--roxo);
+}
+
+/* ==========================
+   TRANSIÇÕES
+========================== */
+
+button, .card, a {
+    transition: 0.3s ease;
+}

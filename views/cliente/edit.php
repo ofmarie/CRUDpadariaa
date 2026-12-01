@@ -25,6 +25,7 @@
     <link href="../../css/bootstrap.min.css" rel="stylesheet" />
     <meta name="theme-color" content="#712cf9" />
     <link href="../../css/dashboard.css" rel="stylesheet" />
+    <link href="../../css/style.css" rel="stylesheet" />
     <style>
       .bd-placeholder-img {
         font-size: 1.125rem;
@@ -32,6 +33,7 @@
         -webkit-user-select: none;
         -moz-user-select: none;
         user-select: none;
+        color: #ff1493;
       }
       @media (min-width: 768px) {
         .bd-placeholder-img-lg {
@@ -41,12 +43,12 @@
       .b-example-divider {
         width: 100%;
         height: 3rem;
-        background-color: #0000001a;
-        border: solid rgba(0, 0, 0, 0.15);
+        background-color: #f3e5f5;
+        border: solid rgba(142, 68, 173, 0.25);
         border-width: 1px 0;
         box-shadow:
-          inset 0 0.5em 1.5em #0000001a,
-          inset 0 0.125em 0.5em #00000026;
+          inset 0 0.5em 1.5em rgba(142, 68, 173, 0.10),
+          inset 0 0.125em 0.5em rgba(236, 64, 122, 0.15);
       }
       .b-example-vr {
         flex-shrink: 0;
@@ -56,6 +58,7 @@
       .bi {
         vertical-align: -0.125em;
         fill: currentColor;
+        color: #4b0082;
       }
       .nav-scroller {
         position: relative;
@@ -74,19 +77,19 @@
         -webkit-overflow-scrolling: touch;
       }
       .btn-bd-primary {
-        --bd-violet-bg: #712cf9;
-        --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+        --bd-violet-bg: #8e44ad;
+        --bd-violet-rgb: 142, 68, 173;
         --bs-btn-font-weight: 600;
         --bs-btn-color: var(--bs-white);
         --bs-btn-bg: var(--bd-violet-bg);
         --bs-btn-border-color: var(--bd-violet-bg);
         --bs-btn-hover-color: var(--bs-white);
-        --bs-btn-hover-bg: #6528e0;
-        --bs-btn-hover-border-color: #6528e0;
+        --bs-btn-hover-bg: #6a1b9a;
+        --bs-btn-hover-border-color: #6a1b9a;
         --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
         --bs-btn-active-color: var(--bs-btn-hover-color);
-        --bs-btn-active-bg: #5a23c8;
-        --bs-btn-active-border-color: #5a23c8;
+        --bs-btn-active-bg: #4b0082;
+        --bs-btn-active-border-color: #4b0082;
       }
       .bd-mode-toggle {
         z-index: 1500;
@@ -97,6 +100,7 @@
       }
       .bd-mode-toggle .dropdown-menu .active .bi {
         display: block !important;
+        color: #ff1493;
       }
     </style>
   </head>
